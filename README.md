@@ -24,7 +24,7 @@
 <p><a href="https://fallintanishq.in/"><picture>
   <source media="(min-width: 1024px)" width="49%" srcset="assets/harbour.jpg">
   <img align="right" width="100%" src="assets/harbour.jpg" alt="My portfolio — a harbour at sunset">
-</picture></a></p>
+</picture></a>&nbsp;</p>
 
 ```python
 class Tanyx:
@@ -103,7 +103,7 @@ An anime journal with a browser extension that logs episodes as I watch on Crunc
 
 <br/>
 
-<img width="98%" src="https://raw.githubusercontent.com/FallinTanishq/FallinTanishq/output/github-contribution-grid-snake-dark.svg?v=3" alt="A snake following my GitHub contributions"/>
+<img width="98%" src="https://raw.githubusercontent.com/FallinTanishq/FallinTanishq/output/github-contribution-grid-snake-dark.svg?palette=tanyx" alt="A snake following my GitHub contributions"/>
 
 </div>
 
